@@ -11,3 +11,12 @@
 * Use the command: _//ping_ to find your ping!
 * Use the command: _/ezping_ to get info about the plugin!
 * Even tells you the quality of your ping is based on 5 ranges!
+***
+## Ranges for Pings
+* Less than 50ms -> Excellent
+* Between 50ms & 100ms -> Good
+* Between 100ms & 200ms -> Ok
+* Between 200ms & 500ms -> Poor
+* Over 500ms -> Extremely Poor
+
+**_These can all be changed in the main.php_ (Soon to incorporate a config for setting these up exactly)**
