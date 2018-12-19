@@ -1,7 +1,7 @@
 # Thanks for downloading EZPing by **Xenophilicy**!
 
 ## What is EZPing?
-**EZPing** is a super simplistic plugin that doesn't require any extra dependencies and no extra config file configurations! You can very easily get this on your server with no hassle at all, there is no interaction with any other plugin, so you are guaranteed to not have any errors!
+**EZPing** is a super simplistic plugin that doesn't require any extra dependencies or plugins to go along with it! You can very easily get this on your server with no hassle at all, there is no interaction with any other plugin, so you are guaranteed to not have any errors!
 ***
 ## EZPing Details
 * **API:** 3.0.0
