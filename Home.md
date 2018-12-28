@@ -4,7 +4,7 @@
 **EZPing** is a super simplistic plugin that doesn't require any extra dependencies or plugins to go along with it! You can very easily get this on your server with no hassle at all, there is no interaction with any other plugin, so you are guaranteed to not have any errors!
 ***
 ## EZPing Details
-* **API:** 3.5.1
+* **API:** 3.5.0+
 * **Version:** 1.2.0
 * **Basic Description:** Get your ping by typing /ping
 * _Very simple code for editing and debugging_
