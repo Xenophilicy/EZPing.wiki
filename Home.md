@@ -14,10 +14,10 @@
 * Even tells you the quality of your ping based on 5 ranges!
 ***
 ## Default Ranges for Pings
-* Less than 50ms -> Excellent
-* Between 50ms & 100ms -> Good
-* Between 100ms & 200ms -> Ok
-* Between 200ms & 500ms -> Poor
-* Over 500ms -> Extremely Poor
+* Less than 50ms → Excellent
+* Between 50ms & 100ms → Good
+* Between 100ms & 200ms → Ok
+* Between 200ms & 500ms → Poor
+* Over 500ms → Extremely Poor
 
 ***These can all be changed in the config.php***
