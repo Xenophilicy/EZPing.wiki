@@ -5,12 +5,13 @@
 ***
 ## EZPing Details
 * **API:** 3.5.0+
-* **Version:** 1.2.0
+* **Version:** 1.3.0
 * **Basic Description:** Get your ping by typing /ping
 * _Very simple code for editing and debugging_
 * Use the command: _/ping_ to find your ping!
+* Use the command: _/ping \<player-name>_ to find another player's ping!
 * Use the command: _/ezping_ to get info about the plugin!
-* Even tells you the quality of your ping is based on 5 ranges!
+* Even tells you the quality of your ping based on 5 ranges!
 ***
 ## Default Ranges for Pings
 * Less than 50ms -> Excellent
