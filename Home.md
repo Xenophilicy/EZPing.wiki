@@ -5,7 +5,7 @@
 ***
 ## EZPing Details
 * **API:** 3.5.0+
-* **Version:** 1.3.0
+* **Version:** 1.3.5
 * **Basic Description:** Get your ping by typing /ping
 * _Very simple code for editing and debugging_
 * Use the command: _/ping_ to find your ping!
